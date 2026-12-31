@@ -133,6 +133,7 @@ body{background:linear-gradient(135deg,#0f172a,#1e1b4b 55%,#0f172a)}
 section{animation:fadeup .7s ease both}
 @keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.hero-photo,section{animation:none}}
+body.light{background:#f6f8fc}body.light .card,body.light .step{background:#fff}body.light .hero-name{background:none;color:#12203a;-webkit-text-fill-color:#12203a}
 </style>
 </head>
 <body>
@@ -193,7 +194,7 @@ section{animation:fadeup .7s ease both}
 <h2><span class="secnum">03.</span>Selected impact</h2><p class="sub">Outcomes, not just responsibilities.</p>
 <div class="grid">
 <a class="card card-link" href="case-study-bny-ai-agents.html"><span class="badge">Flagship case study · BNY</span><h3>AI agents for bank operations →</h3><p class="muted small">Automated RFC processing with custom AI agents and MCP servers; ~44 JUnit/Mockito test files raised coverage to 100% across SonarQube/AppScan. Problem, constraints, architecture, trade-offs and measured results.</p></a>
-<a class="card card-link" href="enterprise.html#standard-chartered"><span class="badge">Banking · Standard Chartered</span><h3>ETL &amp; REST orchestration →</h3><p class="muted small">Spring Batch ETL (SACCR/SFT EAD, chunk skip/retry) + REST workflow APIs: 10+ pipelines, throughput +30–40%, manual operations −~50%, maintainability +~25%.</p></a>
+<a class="card card-link" href="case-study-standard-chartered-etl.html"><span class="badge">Banking · Standard Chartered</span><h3>ETL &amp; REST orchestration →</h3><p class="muted small">Spring Batch ETL (SACCR/SFT EAD, chunk skip/retry) + REST workflow APIs: 10+ pipelines, throughput +30–40%, manual operations −~50%, maintainability +~25%.</p></a>
 <a class="card card-link" href="enterprise.html#lokos"><span class="badge">Government · LokOS</span><h3>Digital platform at field scale →</h3><p class="muted small">National Rural Livelihoods Mission platform: 20+ tickets/day across LokOS, Lakhpati Didi and Digital Ajeevika Register; offline sync, Android/Angular root-cause fixes, PostgreSQL validation, UAT/regression for CI/CD rollouts.</p></a>
 <a class="card card-link" href="enterprise.html#wipo"><span class="badge">IPR · WIPO</span><h3>Reporting automation →</h3><p class="muted small">Java/Spring Boot + Excel/Power BI automation: manual reporting −75%, 8 hours/month saved, 24/7 “Menu” report APIs, 1M+ patent/trademark/design packages at 100% integrity, processing +35%.</p></a>
 <a class="card card-link" href="enterprise.html#hawkscode"><span class="badge">IoT · HawksCode</span><h3>Smart fleet management →</h3><p class="muted small">Android fleet app for Jaipur City with Java/Embedded C/PostgreSQL/MQTT and Raspberry Pi middleware: prototype in 6 months, latency −15%, response time +25% faster.</p></a>
