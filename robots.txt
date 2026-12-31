@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samdruster10.github.io/sitemap.xml
