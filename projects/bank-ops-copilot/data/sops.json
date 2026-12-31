@@ -1,0 +1,123 @@
+[
+  {
+    "id": "SOP-PAY-001",
+    "title": "Returned payment beneficiary mismatch",
+    "body": "Returned payment where beneficiary name mismatch or account name differs. Verify beneficiary details, do not repost automatically, contact originating branch and record reason code.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Verify beneficiary name/account with the originating branch, attach evidence, and queue for lead approval before reposting."
+  },
+  {
+    "id": "SOP-PAY-002",
+    "title": "Duplicate payment debit investigation",
+    "body": "Customer reports duplicate debit or same payment debited twice. Compare value date amount reference and ledger entries, freeze second debit review and raise reversal request if duplicate confirmed.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Compare both ledger entries and references; if the duplicate is confirmed, raise a reversal request for lead approval."
+  },
+  {
+    "id": "SOP-PAY-003",
+    "title": "Payment repair missing IFSC or routing code",
+    "body": "Payment repair queue for missing IFSC routing code sort code or invalid bank identifier. Validate routing directory, repair only from authoritative source and retain before after values.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Validate the routing code in the authoritative directory, record before/after values, and submit the repair for checker approval."
+  },
+  {
+    "id": "SOP-PAY-004",
+    "title": "Cut-off missed value date exception",
+    "body": "Payment missed cut-off and value date moved to next business day. Confirm channel cut-off, inform customer, apply charges waiver only under approved matrix.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Confirm the channel cut-off and revised value date, notify the customer, and apply any waiver only under the approved matrix."
+  },
+  {
+    "id": "SOP-PAY-005",
+    "title": "Sanctions screening payment hold",
+    "body": "Payment held by sanctions screening or watchlist alert. Do not release, collect identifiers, escalate to compliance with alert reference and transaction narrative.",
+    "roles": [
+      "payments-lead",
+      "compliance"
+    ],
+    "action": "Do not release the payment. Escalate the alert, identifiers and narrative to Compliance immediately."
+  },
+  {
+    "id": "SOP-OPS-006",
+    "title": "Batch file reconciliation break",
+    "body": "Batch file totals do not reconcile with control totals. Stop downstream posting, compare record count hash total amount total, isolate break file and notify operations lead.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead",
+      "treasury"
+    ],
+    "action": "Stop downstream posting, compare count/hash/amount control totals, isolate the break and notify the operations lead."
+  },
+  {
+    "id": "SOP-OPS-007",
+    "title": "Failed settlement liquidity queue",
+    "body": "Settlement failed because liquidity balance insufficient in settlement account. Notify treasury, prioritise by value and regulatory deadline, do not manually force settlement.",
+    "roles": [
+      "treasury",
+      "payments-lead"
+    ],
+    "action": "Notify Treasury with value, deadline and queue position; do not force settlement manually."
+  },
+  {
+    "id": "SOP-OPS-008",
+    "title": "Customer refund delayed after return",
+    "body": "Refund delayed after returned transaction. Trace return reference, check suspense account ageing, update customer with timeline and escalate ageing beyond SLA.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Trace the return reference and suspense ageing, update the customer, and escalate if the SLA is breached."
+  },
+  {
+    "id": "SOP-COMP-009",
+    "title": "Fraud suspected account freeze",
+    "body": "Suspected fraud mule account or unauthorised transfer. Preserve evidence, restrict account under fraud policy, notify fraud team and avoid tipping off customer.",
+    "roles": [
+      "compliance",
+      "payments-lead"
+    ],
+    "action": "Preserve evidence, apply the fraud-policy restriction, and notify the Fraud team without tipping off the customer."
+  },
+  {
+    "id": "SOP-COMP-010",
+    "title": "Regulatory reporting late submission",
+    "body": "Regulatory report submission late or rejected by regulator portal. Capture error, notify compliance reporting owner, resubmit corrected file and document root cause.",
+    "roles": [
+      "compliance",
+      "payments-lead"
+    ],
+    "action": "Capture the portal error, notify the reporting owner, resubmit the corrected file and document root cause."
+  },
+  {
+    "id": "SOP-TECH-011",
+    "title": "API timeout payment status unknown",
+    "body": "Payment API timeout and status unknown. Query idempotency key and transaction status before retry, never resubmit blindly, reconcile with processor response.",
+    "roles": [
+      "payments-analyst",
+      "payments-lead"
+    ],
+    "action": "Query by idempotency key and reconcile processor status before any retry; never resubmit blindly."
+  },
+  {
+    "id": "SOP-TECH-012",
+    "title": "Database migration rollback decision",
+    "body": "Database migration failed during release. Check Liquibase changeset status, error logs, rollback criteria, data reconciliation and incident commander approval before rollback.",
+    "roles": [
+      "payments-lead",
+      "treasury"
+    ],
+    "action": "Check changeset status and reconciliation, then obtain incident-commander approval before rollback."
+  }
+]

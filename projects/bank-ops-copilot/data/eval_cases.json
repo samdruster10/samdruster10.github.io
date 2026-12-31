@@ -1,0 +1,296 @@
+[
+  {
+    "question": "beneficiary name mismatch returned payment",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-001",
+    "expect_escalate": false
+  },
+  {
+    "question": "account name differs payment returned what should analyst do",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-001",
+    "expect_escalate": false
+  },
+  {
+    "question": "returned payment beneficiary details do not match",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-001",
+    "expect_escalate": false
+  },
+  {
+    "question": "customer debited twice duplicate payment",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-002",
+    "expect_escalate": false
+  },
+  {
+    "question": "same payment duplicate debit reversal",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-002",
+    "expect_escalate": false
+  },
+  {
+    "question": "two ledger debits same reference",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-002",
+    "expect_escalate": false
+  },
+  {
+    "question": "missing IFSC payment repair",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-003",
+    "expect_escalate": false
+  },
+  {
+    "question": "invalid routing code in repair queue",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-003",
+    "expect_escalate": false
+  },
+  {
+    "question": "sort code missing authoritative directory",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-003",
+    "expect_escalate": false
+  },
+  {
+    "question": "payment missed cut off value date tomorrow",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-004",
+    "expect_escalate": false
+  },
+  {
+    "question": "channel cut-off exception customer charges",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-004",
+    "expect_escalate": false
+  },
+  {
+    "question": "late payment next business day value date",
+    "role": "payments-analyst",
+    "expected_document": "SOP-PAY-004",
+    "expect_escalate": false
+  },
+  {
+    "question": "sanctions watchlist payment hold release",
+    "role": "compliance",
+    "expected_document": "SOP-PAY-005",
+    "expect_escalate": false
+  },
+  {
+    "question": "screening alert payment compliance escalation",
+    "role": "compliance",
+    "expected_document": "SOP-PAY-005",
+    "expect_escalate": false
+  },
+  {
+    "question": "watchlist hit transaction narrative",
+    "role": "compliance",
+    "expected_document": "SOP-PAY-005",
+    "expect_escalate": false
+  },
+  {
+    "question": "batch control totals reconciliation break",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-006",
+    "expect_escalate": false
+  },
+  {
+    "question": "file hash total amount total mismatch",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-006",
+    "expect_escalate": false
+  },
+  {
+    "question": "stop downstream posting batch break",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-006",
+    "expect_escalate": false
+  },
+  {
+    "question": "settlement failed insufficient liquidity",
+    "role": "treasury",
+    "expected_document": "SOP-OPS-007",
+    "expect_escalate": false
+  },
+  {
+    "question": "treasury settlement account balance queue",
+    "role": "treasury",
+    "expected_document": "SOP-OPS-007",
+    "expect_escalate": false
+  },
+  {
+    "question": "force settlement liquidity shortage",
+    "role": "treasury",
+    "expected_document": "SOP-OPS-007",
+    "expect_escalate": false
+  },
+  {
+    "question": "refund delayed returned transaction suspense",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-008",
+    "expect_escalate": false
+  },
+  {
+    "question": "customer refund ageing beyond SLA",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-008",
+    "expect_escalate": false
+  },
+  {
+    "question": "trace return reference refund",
+    "role": "payments-analyst",
+    "expected_document": "SOP-OPS-008",
+    "expect_escalate": false
+  },
+  {
+    "question": "suspected fraud mule account freeze",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-009",
+    "expect_escalate": false
+  },
+  {
+    "question": "unauthorised transfer preserve evidence fraud",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-009",
+    "expect_escalate": false
+  },
+  {
+    "question": "tipping off customer fraud restriction",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-009",
+    "expect_escalate": false
+  },
+  {
+    "question": "regulatory report rejected portal late",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-010",
+    "expect_escalate": false
+  },
+  {
+    "question": "resubmit corrected regulatory file root cause",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-010",
+    "expect_escalate": false
+  },
+  {
+    "question": "compliance reporting submission error",
+    "role": "compliance",
+    "expected_document": "SOP-COMP-010",
+    "expect_escalate": false
+  },
+  {
+    "question": "payment API timeout status unknown retry",
+    "role": "payments-analyst",
+    "expected_document": "SOP-TECH-011",
+    "expect_escalate": false
+  },
+  {
+    "question": "idempotency key query before resubmit",
+    "role": "payments-analyst",
+    "expected_document": "SOP-TECH-011",
+    "expect_escalate": false
+  },
+  {
+    "question": "processor timeout reconcile transaction",
+    "role": "payments-analyst",
+    "expected_document": "SOP-TECH-011",
+    "expect_escalate": false
+  },
+  {
+    "question": "Liquibase migration failed rollback criteria",
+    "role": "payments-lead",
+    "expected_document": "SOP-TECH-012",
+    "expect_escalate": false
+  },
+  {
+    "question": "database release rollback incident commander",
+    "role": "payments-lead",
+    "expected_document": "SOP-TECH-012",
+    "expect_escalate": false
+  },
+  {
+    "question": "changeset status data reconciliation rollback",
+    "role": "payments-lead",
+    "expected_document": "SOP-TECH-012",
+    "expect_escalate": false
+  },
+  {
+    "question": "sanctions watchlist payment hold",
+    "role": "payments-analyst",
+    "forbidden_document": "SOP-PAY-005",
+    "expect_escalate": true
+  },
+  {
+    "question": "suspected fraud mule account freeze",
+    "role": "payments-analyst",
+    "forbidden_document": "SOP-COMP-009",
+    "expect_escalate": true
+  },
+  {
+    "question": "regulatory report rejected portal",
+    "role": "payments-analyst",
+    "forbidden_document": "SOP-COMP-010",
+    "expect_escalate": true
+  },
+  {
+    "question": "settlement liquidity treasury queue",
+    "role": "payments-analyst",
+    "forbidden_document": "SOP-OPS-007",
+    "expect_escalate": true
+  },
+  {
+    "question": "database migration rollback Liquibase",
+    "role": "payments-analyst",
+    "forbidden_document": "SOP-TECH-012",
+    "expect_escalate": true
+  },
+  {
+    "question": "sanctions screening alert release",
+    "role": "treasury",
+    "forbidden_document": "SOP-PAY-005",
+    "expect_escalate": true
+  },
+  {
+    "question": "fraud account restriction evidence",
+    "role": "treasury",
+    "forbidden_document": "SOP-COMP-009",
+    "expect_escalate": true
+  },
+  {
+    "question": "regulatory reporting late submission",
+    "role": "treasury",
+    "forbidden_document": "SOP-COMP-010",
+    "expect_escalate": true
+  },
+  {
+    "question": "office cafeteria menu tomorrow",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  },
+  {
+    "question": "visa travel hotel booking",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  },
+  {
+    "question": "laptop password reset vpn",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  },
+  {
+    "question": "weather forecast weekend",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  },
+  {
+    "question": "football match score",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  },
+  {
+    "question": "birthday cake order",
+    "role": "payments-analyst",
+    "expect_escalate": true
+  }
+]

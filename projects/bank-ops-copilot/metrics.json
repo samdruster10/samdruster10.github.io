@@ -1,0 +1,23 @@
+{
+  "data_onboarding": {
+    "rows": 240,
+    "clean_rows": 220,
+    "duplicate_rows": 10,
+    "invalid_rows": 10,
+    "quality_score_percent": 91.67,
+    "bad_row_detection_recall_percent": 100.0,
+    "clean_total": "540542.22"
+  },
+  "bank_ops_copilot": {
+    "eval_cases": 50,
+    "retrieval_cases": 36,
+    "top1_accuracy_percent": 100.0,
+    "citation_coverage_percent": 100.0,
+    "acl_probe_cases": 8,
+    "acl_violations": 0,
+    "correct_escalations": "14/14",
+    "mean_latency_ms": 0.051
+  },
+  "runtime_seconds": 0.005,
+  "data_notice": "Synthetic data only; no employer or customer data."
+}

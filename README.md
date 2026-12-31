@@ -26,3 +26,8 @@ Open `index.html` in a browser — no build step or dependencies.
 - Email: hsalmancs5@gmail.com
 - LinkedIn: https://www.linkedin.com/in/hsalmancs
 - GitHub: https://github.com/samdruster10
+
+## Repository folders
+- `projects/bank-ops-copilot/` — demo code, synthetic data, tests, screenshots and metrics
+- `case-studies/bny-ai-agents/` — flagship case-study page
+- `profile/README.md` — GitHub profile README copy (publish in `samdruster10/samdruster10` repo for profile display)
