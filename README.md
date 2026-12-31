@@ -1,19 +1,24 @@
 # Syed Salman Hasan | Senior Software Engineer & FDE
 
-Portfolio website
-
-One-page portfolio tailored for Senior Backend and Forward Deployed Engineer roles, built from my résumé.
+Professional portfolio for Senior Backend and Forward Deployed Engineer roles, plus select engineering engagements.
 
 **Live site:** https://samdruster10.github.io/
 
-## Highlights
-- Impact stats and selected outcomes (BNY, Standard Chartered, LokOS, WIPO, IoT fleet)
-- Forward-deployed working approach: Discover → Decompose → Build → Prove → Productionise
-- Experience timeline, grouped skills, education and AWS Certified Cloud Practitioner
-- Light/dark toggle, responsive layout, print-friendly, no dependencies
+## What it covers
+- Enterprise backend engineering: Java, Spring Boot, microservices, REST APIs and data pipelines
+- AI automation and forward-deployed delivery: agents, MCP, guardrails, evals and customer rollout
+- Production reliability: CI/CD, migrations with rollback, testing, security and observability
+- Selected outcomes across BNY, Standard Chartered, LokOS, WIPO and HawksCode IoT
+- Services, engagement models, engineering standards and direct contact paths for recruiters and teams
+
+## Pages
+- `enterprise.html` — backend-only work
+- `ai-fde.html` — AI/MCP/FDE-only work
+- `devops.html` — data, DevOps and reliability-only work
+- `resume.html` — phone-free printable résumé
 
 ## Run locally
-Open `index.html` in a browser — no build step.
+Open `index.html` in a browser — no build step or dependencies.
 
 ## Contact
 - Email: hsalmancs5@gmail.com
