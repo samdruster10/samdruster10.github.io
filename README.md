@@ -16,6 +16,8 @@ Professional portfolio for Senior Backend and Forward Deployed Engineer roles, p
 - `ai-fde.html` — AI/MCP/FDE-only work
 - `devops.html` — data, DevOps and reliability-only work
 - `resume.html` — phone-free printable résumé
+- `demo.html` — Bank Ops Copilot + data-onboarding working demo (synthetic data)
+- `case-study-bny-ai-agents.html` — flagship AI agents/MCP case study
 
 ## Run locally
 Open `index.html` in a browser — no build step or dependencies.

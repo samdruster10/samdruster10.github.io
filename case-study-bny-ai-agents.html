@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case Study: AI Agents & MCP in a Regulated Bank — Syed Salman Hasan</title>
+<meta name="description" content="Flagship case study: custom AI agents and MCP servers automating RFC and operational workflows at BNY via Wipro, with constraints, architecture, trade-offs and measured results.">
+<link rel="canonical" href="https://samdruster10.github.io/case-study-bny-ai-agents.html">
+<meta property="og:type" content="article"><meta property="og:title" content="AI Agents & MCP in a Regulated Bank — Case Study"><meta property="og:description" content="Problem, constraints, architecture, trade-offs and measured results from production AI automation in banking."><meta property="og:url" content="https://samdruster10.github.io/case-study-bny-ai-agents.html"><meta property="og:image" content="https://samdruster10.github.io/og.svg">
+<style>:root{--bg:#0b1220;--card:#111a2e;--text:#e8eef8;--muted:#a9b7cc;--accent:#4da3ff;--teal:#2dd4bf;--border:#22314f}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}.wrap{max-width:980px;margin:auto;padding:30px 20px 64px}a{color:var(--accent)}h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.035em;margin:.35em 0}h2{margin-top:42px;letter-spacing:-.02em}.lead,.muted{color:var(--muted)}.pill,.badge{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:5px 11px;color:var(--teal);font-weight:750;font-size:.84rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}.metric b{display:block;font-size:1.7rem}.metric span{color:var(--muted)}table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid var(--border);padding:12px;text-align:left;vertical-align:top}th{background:var(--card)}td{color:var(--muted)}td strong{color:var(--text)}.diagram{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;overflow-x:auto}.btn{display:inline-block;background:var(--accent);color:#06101f;padding:11px 16px;border-radius:10px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--border)}@media(max-width:640px){table{font-size:.9rem}th,td{padding:9px}}</style></head>
+<body><main class="wrap">
+<a href="index.html">← Portfolio</a> · <a href="ai-fde.html">AI Automation & FDE</a>
+<p><span class="pill">Flagship case study · Banking · Production AI automation</span></p>
+<h1>AI agents & MCP inside a regulated bank</h1>
+<p class="lead">Custom AI agents and MCP servers automating RFC processing and operational workflows at Bank of New York (BNY) via Wipro — designed around real team process, validation evidence and production controls, not a demo prompt.</p>
+<p class="muted"><strong>Confidentiality note:</strong> this page describes the problem pattern, architecture and outcomes at a public level only. No employer code, customer data, internal screenshots or confidential process detail is included.</p>
+
+<h2>Measured results</h2>
+<div class="grid">
+<div class="card metric"><b>7</b><span>repositories / services in scope for platform and DevOps onboarding work</span></div>
+<div class="card metric"><b>~44</b><span>JUnit/Mockito test files added for quality evidence</span></div>
+<div class="card metric"><b>100%</b><span>coverage reported across SonarQube/AppScan quality gates</span></div>
+<div class="card metric"><b>Production</b><span>agent/MCP automation adopted inside a regulated environment</span></div>
+</div>
+
+<h2>Problem</h2>
+<p>Operational change work in a bank is document-heavy, evidence-heavy and approval-heavy. RFC processing, readiness checks, SQL validation and QA regression evidence require engineers to gather context from multiple systems, repeat manual checks and produce artefacts reviewers can trust. The bottleneck is not typing code; it is assembling correct context, proving checks were run and keeping an audit trail.</p>
+<p>The goal was to automate repeatable operational steps while preserving the controls a regulated bank requires: access boundaries, validation, reviewability and safe failure.</p>
+
+<h2>Constraints</h2>
+<div class="grid">
+<div class="card"><h3>Regulated environment</h3><p class="muted">Security scanning, access control, auditability and change governance are non-negotiable.</p></div>
+<div class="card"><h3>Real process first</h3><p class="muted">Automation had to fit the team’s RFC and readiness workflow, not force a new process around a tool.</p></div>
+<div class="card"><h3>Evidence over claims</h3><p class="muted">Outputs needed QA evidence, pre/post-validation and readiness checklists reviewers could inspect.</p></div>
+<div class="card"><h3>Safe failure</h3><p class="muted">When context or confidence is insufficient, the workflow must stop or escalate rather than invent an action.</p></div>
+</div>
+
+<h2>Architecture</h2>
+<div class="diagram" role="img" aria-label="Architecture diagram: engineer request flows through AI agent, MCP tools, validation, evidence and human approval">
+<svg viewBox="0 0 920 300" width="920" height="300" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#2dd4bf"/></marker></defs>
+<g fill="#0b1220" stroke="#22314f"><rect x="20" y="105" width="140" height="90" rx="14"/><rect x="200" y="105" width="150" height="90" rx="14"/><rect x="390" y="105" width="150" height="90" rx="14"/><rect x="580" y="35" width="150" height="80" rx="14"/><rect x="580" y="185" width="150" height="80" rx="14"/><rect x="770" y="105" width="130" height="90" rx="14"/></g>
+<g fill="#e8eef8" font-size="17" font-weight="700" text-anchor="middle"><text x="90" y="143">Engineer</text><text x="90" y="168">RFC / task</text><text x="275" y="143">AI agent</text><text x="275" y="168">plan + draft</text><text x="465" y="143">MCP servers</text><text x="465" y="168">tools + context</text><text x="655" y="70">Validation</text><text x="655" y="94">SQL / checks</text><text x="655" y="220">QA evidence</text><text x="655" y="244">tests / scans</text><text x="835" y="143">Human</text><text x="835" y="168">approval</text></g>
+<g stroke="#2dd4bf" stroke-width="3" marker-end="url(#a)"><path d="M160 150 H195"/><path d="M350 150 H385"/><path d="M540 130 L575 82"/><path d="M540 170 L575 218"/><path d="M730 82 L800 120"/><path d="M730 218 L800 180"/></g>
+</svg></div>
+<p class="muted">Public-level architecture pattern. MCP exposes bounded operational tools/context to agents; validation and QA evidence are produced before human approval.</p>
+
+<h2>What I built / owned</h2>
+<ul>
+<li>Custom AI agents automating RFC processing inside the bank’s operational workflow.</li>
+<li>MCP servers exposing operational tools and workflow context to agents through bounded interfaces.</li>
+<li>AI-driven tooling for optimised SQL queries and pre/post-validation checks.</li>
+<li>QA regression evidence generation and AI-assisted readiness checklists, including secret-validation support during platform migrations.</li>
+<li>Supporting production engineering across Java 11 services, Liquibase pipelines, GitLab CI/CD, SonarQube/AppScan and zero-downtime migration work.</li>
+</ul>
+
+<h2>Trade-offs</h2>
+<table><thead><tr><th>Decision</th><th>Why</th><th>Trade-off accepted</th></tr></thead><tbody>
+<tr><td><strong>Bounded MCP tools</strong></td><td>Agents get explicit capabilities instead of broad system access.</td><td>More interface design up front; safer and more auditable.</td></tr>
+<tr><td><strong>Human approval remains</strong></td><td>Regulated change work needs accountable review.</td><td>Less “full autonomy”; higher trust and adoption.</td></tr>
+<tr><td><strong>Evidence generation</strong></td><td>Reviewers need proof checks ran, not agent assertions.</td><td>Extra artefacts to maintain; faster, safer review.</td></tr>
+<tr><td><strong>Process-shaped automation</strong></td><td>Fit RFC/readiness workflow teams already use.</td><td>Less generic; more useful in production.</td></tr>
+<tr><td><strong>Quality gates as product</strong></td><td>Tests/scans make AI-assisted change reviewable.</td><td>Slower first slice; fewer regressions later.</td></tr>
+</tbody></table>
+
+<h2>Failure modes & guardrails</h2>
+<ul>
+<li><strong>Wrong context:</strong> bounded tools, validation checks and reviewer-visible evidence.</li>
+<li><strong>Over-automation:</strong> human approval for consequential actions.</li>
+<li><strong>Security findings:</strong> SonarQube/AppScan gates and secret-validation checklists.</li>
+<li><strong>Migration risk:</strong> Liquibase rollback discipline, readiness checks and runbooks.</li>
+<li><strong>Unverifiable output:</strong> QA regression evidence and test coverage as acceptance signals.</li>
+</ul>
+
+<h2>What I would do next</h2>
+<ul>
+<li>Add eval sets for agent task success, citation/evidence completeness and escalation precision.</li>
+<li>Track cycle-time saved per RFC type, reviewer rework rate and failure categories.</li>
+<li>Expand MCP tool catalogue only where repeated manual context-gathering is measured.</li>
+<li>Add cost/latency telemetry per workflow and feedback capture from reviewers.</li>
+</ul>
+
+<h2>Related working demo</h2>
+<p>The public synthetic-data demo applies the same control pattern—ACL filtering, citations, confidence, escalation and audit fields—to a bank-operations scenario.</p>
+<a class="btn" href="demo.html">Open working demo</a><a class="btn secondary" href="ai-fde.html">AI/FDE work</a><a class="btn secondary" href="index.html#contact">Discuss a role or project</a>
+</main></body></html>
