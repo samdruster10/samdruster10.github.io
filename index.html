@@ -145,6 +145,16 @@ p,li{font-size:1.02rem}
 .sub{font-size:1.05rem;max-width:880px}
 .card p,.step p{line-height:1.7}
 @media(max-width:760px){body{font-size:16px}.wrap{padding:0 18px}h1{font-size:2.1rem}}
+/* Small font centre layout */
+body{font-size:15.5px}h1{font-size:clamp(2rem,4vw,3rem)}h2{font-size:clamp(1.45rem,2.4vw,1.9rem)}h3{font-size:1.05rem}p,li{font-size:.95rem}.lead{font-size:1.05rem}
+.logostrip,section.reveal{text-align:center}
+section.reveal .sub,section.reveal .lead{margin-left:auto;margin-right:auto}
+section.reveal .card,section.reveal .step{text-align:center}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.step{padding:16px 12px}.step p{font-size:.86rem}
+.tags{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:center;gap:6px;padding-bottom:6px}
+.tag{font-size:.78rem;padding:5px 9px;white-space:nowrap}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
