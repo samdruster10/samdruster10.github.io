@@ -95,58 +95,38 @@ html[data-theme="light"] .iconlink img{filter:none}
  footer{flex-direction:column;gap:8px}
 }
 @media(max-width:420px){.hero-name{font-size:2rem}.hero-role{font-size:1.1rem}.pill{font-size:.78rem}}
+.work{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px;margin:0 0 22px}
+.work-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:18px}
+.work-head h2{margin:0}.work-head .sub{margin:4px 0 0}
+.cols{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:22px}
+.col h3{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}
+.col p,.col li{color:var(--muted);font-size:.95rem}.col ul{margin:0;padding-left:18px}
+.impact li strong{color:var(--text)}
+@media(max-width:820px){.cols{grid-template-columns:1fr;gap:16px}.work{padding:20px}}
 </style></head><body><div class="wrap">
 <nav><a class="logo" href="index.html">Syed Salman <span>Hasan</span></a><div class="links"><a href="index.html#focus">What I do</a><a href="index.html#work">Impact</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div></nav>
 <div class="hero"><span class="pill">Enterprise development</span>
 <h1 class="hero-name">Work highlights &amp; achievements</h1>
-<p class="lead">Five years of production systems in regulated domains — what was built, why it mattered, and the measured outcome.</p></div>
+<p class="lead">Each engagement kept separate: the relevant work, the technologies used, and the impact it created.</p></div>
 
-<section><h2><span class="secnum">01.</span>Banking — Bank of New York (BNY) · Wipro</h2>
-<p class="sub">Senior Application Engineer · June 2026 – Present</p>
-<div class="grid">
-<div class="card"><h3>AI agents &amp; MCP automation</h3><p class="muted small">Built custom AI agents and MCP servers automating RFC processing and operational workflows inside a regulated bank environment.</p></div>
-<div class="card"><h3>7 repositories maintained</h3><p class="muted small">Java 11 applications, batch and reporting across 7 repos; production SQL fixes, data-lineage mapping and breach-control defect resolution with runbooks.</p></div>
-<div class="card"><h3>Quality &amp; security gates</h3><p class="muted small">~44 JUnit/Mockito test files raised coverage to 100% across SonarQube/AppScan quality scans.</p></div>
-<div class="card"><h3>Zero-downtime delivery</h3><p class="muted small">Liquibase pipelines with verified rollback, DevOps FastPath onboarding for 7 services, SSO integrations (SiteMinder, Kerberos, SailPoint).</p></div>
-</div></section>
-
-<section><h2><span class="secnum">02.</span>Banking — Standard Chartered · Wipro</h2>
-<p class="sub">Senior Software Engineer · November 2025 – June 2026</p>
-<div class="grid">
-<div class="card"><h3>10+ ETL pipelines</h3><p class="muted small">Designed and optimised ETL pipelines lifting throughput 30–40% at ~99% data integrity.</p></div>
-<div class="card"><h3>REST workflow orchestration</h3><p class="muted small">Workflow and monitoring APIs cut manual operations by ~50%.</p></div>
-<div class="card"><h3>Data-layer optimisation</h3><p class="muted small">PostgreSQL / Spring Data JPA tuning, reusable error-handling and parallel processing patterns reused across services.</p></div>
-</div></section>
-
-<section><h2><span class="secnum">03.</span>Government — LokOS Digital Platform · Trigyn</h2>
-<p class="sub">Software Engineer II · October 2023 – July 2025</p>
-<div class="grid">
-<div class="card"><h3>Field-scale platform support</h3><p class="muted small">Resolved 20+ tickets daily across LokOS, Lakhpati Didi and Digital Ajeevika Register — full-stack fixes across Java 8/Spring, Android (Java) and Angular.</p></div>
-<div class="card"><h3>Release quality ownership</h3><p class="muted small">Led UAT/regression and PostgreSQL validation for CI/CD feature rollouts to field users.</p></div>
-<div class="card"><h3>Performance &amp; data-sync fixes</h3><p class="muted small">UI/UX, performance and offline data-sync issue resolution for low-connectivity field operations.</p></div>
-</div></section>
-
-<section><h2><span class="secnum">04.</span>Intellectual Property — WIPO CASE · Trigyn</h2>
-<p class="sub">Associate Software Engineer · October 2021 – August 2023</p>
-<div class="grid">
-<div class="card"><h3>Reporting automation −75%</h3><p class="muted small">Java/Spring Boot automation slashed manual reporting effort by 75%.</p></div>
-<div class="card"><h3>1M+ patent records, 100% integrity</h3><p class="muted small">Data-processing optimisation (+35%) with 100% integrity across 1M+ patent records.</p></div>
-<div class="card"><h3>Global REST API support</h3><p class="muted small">REST API support for global IP-office teams on the WIPO CASE platform.</p></div>
-</div></section>
-
-<section><h2><span class="secnum">05.</span>IoT Product — Smart Fleet Management · HawksCode</h2>
-<p class="sub">IoT Developer · March – September 2021</p>
-<div class="grid">
-<div class="card"><h3>Real-time device middleware</h3><p class="muted small">Java/PostgreSQL/MQTT backend middleware and integrations for real-time device-to-application communication in a fleet product.</p></div>
-</div></section>
-
-<section><h2><span class="secnum">06.</span>Currently building</h2>
-<p class="sub">Portfolio builds in progress — synthetic data only, not customer deployments.</p>
-<div class="grid">
-<div class="card"><h3>Bank Ops Copilot</h3><p class="muted small">Cited RAG with access controls and measured evals for bank operations knowledge.</p></div>
-<div class="card"><h3>Data-onboarding accelerator</h3><p class="muted small">Audit and mapping tooling for messy customer data onboarding.</p></div>
-</div>
-<p style="margin-top:26px"><a class="btn primary" href="index.html">← Back to portfolio</a></p>
-</section>
+<section style="border-top:none;padding-top:10px"><article class="work" id="bny"><div class="work-head"><div><h2><span class="secnum">01.</span>Bank of New York (BNY) · Wipro</h2><p class="sub">Senior Application Engineer · June 2026 – Present · Banking</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>Custom AI agents and MCP servers for RFC processing and operational workflows</li><li>Java applications, batch jobs and reporting maintained across 7 repositories</li><li>Production SQL fixes, data-lineage mapping and breach-control defect resolution with runbooks</li><li>Liquibase database pipelines and SSO integrations for regulated services</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">Java 11</span><span class="tag">Spring Boot</span><span class="tag">AI agents</span><span class="tag">MCP</span><span class="tag">JUnit / Mockito</span><span class="tag">SonarQube</span><span class="tag">AppScan</span><span class="tag">Liquibase</span><span class="tag">SiteMinder</span><span class="tag">Kerberos</span><span class="tag">SailPoint</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li><strong>100%</strong> test coverage across quality and security scans (~44 test files)</li><li><strong>7 services</strong> onboarded to DevOps FastPath</li><li>Zero-downtime releases with verified rollback</li></ul></div></div></article><article class="work" id="standard-chartered"><div class="work-head"><div><h2><span class="secnum">02.</span>Standard Chartered · Wipro</h2><p class="sub">Senior Software Engineer · November 2025 – June 2026 · Banking</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>ETL pipelines for banking data movement and transformation</li><li>REST APIs orchestrating operational workflows and monitoring</li><li>PostgreSQL and Spring Data JPA performance tuning</li><li>Reusable error-handling and parallel-processing patterns for other services</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">ETL</span><span class="tag">PostgreSQL</span><span class="tag">Spring Data JPA</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li><strong>10+</strong> ETL pipelines delivered</li><li><strong>30–40%</strong> higher pipeline throughput</li><li><strong>~50%</strong> less manual operations work</li><li><strong>~99%</strong> data integrity maintained</li></ul></div></div></article><article class="work" id="lokos"><div class="work-head"><div><h2><span class="secnum">03.</span>LokOS Digital Platform · Trigyn</h2><p class="sub">Software Engineer II · October 2023 – July 2025 · Government</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>Full-stack fixes across LokOS, Lakhpati Didi and Digital Ajeevika Register</li><li>UAT, regression testing and PostgreSQL validation for feature rollouts</li><li>Performance, UI/UX and offline data-sync fixes for low-connectivity field use</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">Java 8</span><span class="tag">Spring</span><span class="tag">Android (Java)</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">CI/CD</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li><strong>20+</strong> field tickets resolved daily</li><li>Safer CI/CD rollouts through owned release validation</li><li>More reliable offline sync for field users</li></ul></div></div></article><article class="work" id="wipo"><div class="work-head"><div><h2><span class="secnum">04.</span>WIPO CASE · Trigyn</h2><p class="sub">Associate Software Engineer · October 2021 – August 2023 · Intellectual Property</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>Reporting automation for patent-office workflows</li><li>Data-processing optimisation for large patent datasets</li><li>REST API support for global IP-office teams</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">Data processing</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li><strong>75%</strong> less manual reporting effort</li><li><strong>35%</strong> faster data processing</li><li><strong>1M+</strong> patent records at <strong>100%</strong> integrity</li></ul></div></div></article><article class="work" id="hawkscode"><div class="work-head"><div><h2><span class="secnum">05.</span>Smart Fleet Management · HawksCode</h2><p class="sub">IoT Developer · March – September 2021 · IoT Product</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>Backend middleware connecting fleet devices to the application</li><li>Real-time device-to-application communication and integrations</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">Java</span><span class="tag">PostgreSQL</span><span class="tag">MQTT</span><span class="tag">IoT middleware</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li>Real-time fleet data flow between devices and application</li><li>Product backend foundation for fleet operations</li></ul></div></div></article><article class="work" id="building"><div class="work-head"><div><h2><span class="secnum">06.</span>Currently building</h2><p class="sub">Portfolio builds in progress · Synthetic data only — not customer deployments</p></div></div>
+<div class="cols"><div class="col"><h3>Relevant work</h3><ul><li>Bank Ops Copilot: cited RAG over bank-operations knowledge with access controls</li><li>Data-onboarding accelerator: audit and mapping tooling for messy customer data</li></ul></div>
+<div class="col"><h3>Technologies used</h3><div class="tags" style="margin-top:0"><span class="tag">RAG</span><span class="tag">LLM applications</span><span class="tag">Access controls</span><span class="tag">Evals</span><span class="tag">Data auditing</span></div></div>
+<div class="col impact"><h3>Impact created</h3><ul><li>Measured answer quality through evals (in progress)</li><li>Faster, safer customer-data onboarding (in progress)</li></ul></div></div></article><p style="margin-top:26px"><a class="btn primary" href="index.html">← Back to portfolio</a></p></section>
 <footer><span>Syed Salman Hasan · Bengaluru, India</span><span><a href="mailto:hsalmancs5@gmail.com">hsalmancs5@gmail.com</a></span></footer>
 </div></body></html>
