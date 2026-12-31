@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Salman Hasan | Senior Software Engineer & FDE</title>
+<meta name="description" content="Senior Java/Spring Boot engineer in Bengaluru building enterprise backend systems, AI automation and customer-facing deployments across banking, government and IPR.">
+<meta property="og:title" content="Syed Salman Hasan | Senior Software Engineer & FDE">
+<meta property="og:description" content="Java, Spring Boot, microservices, CI/CD and AI automation. 5+ years across banking, government and IPR.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samdruster10.github.io/Website/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234da3ff'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2306101f'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1220;--bg2:#0e1830;--card:#111a2e;--text:#e8eef8;--muted:#a9b7cc;--accent:#4da3ff;--accent2:#2dd4bf;--border:#22314f;--shadow:0 18px 45px rgba(0,0,0,.35)}
+body.light{--bg:#f6f8fc;--bg2:#eaf1fb;--card:#ffffff;--text:#12203a;--muted:#4d5f7a;--border:#d7e1f0;--shadow:0 14px 35px rgba(18,32,58,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:20}
+nav{display:flex;justify-content:space-between;align-items:center;padding:13px 0;gap:14px;flex-wrap:wrap}
+.brand{font-weight:850;color:var(--text);letter-spacing:-.02em}.brand span{color:var(--accent)}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem;align-items:center}
+.toggle{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.88rem}
+.hero{padding:64px 0 40px;max-width:900px}
+.pill{display:inline-block;border:1px solid var(--border);background:var(--card);border-radius:999px;padding:6px 12px;color:var(--accent2);font-weight:700;font-size:.84rem}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:760;line-height:1.04;letter-spacing:-.035em;margin:.35em 0}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.75rem;letter-spacing:-.02em;margin:0 0 8px}h3{margin:.15em 0 .35em}
+.sub{color:var(--muted);margin:0 0 22px;max-width:760px}
+.lead{font-size:1.16rem;color:var(--muted);max-width:800px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:11px;border:1px solid var(--border);background:var(--card);color:var(--text);font-weight:700}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#06101f}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:38px 0 6px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.65rem;letter-spacing:-.03em}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:46px 0;border-top:1px solid var(--border)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:21px;transition:transform .18s,border-color .18s}
+.card:hover{border-color:var(--accent)}
+.icon{font-size:1.45rem}.muted{color:var(--muted)}.small{font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.84rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#06101f;font-weight:850;margin-bottom:10px}
+.timeline{border-left:2px solid var(--border);margin-left:8px;padding-left:26px}
+.job{position:relative;padding:8px 0 26px}.job:last-child{padding-bottom:4px}
+.job::before{content:"";position:absolute;left:-35px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--accent2);border:3px solid var(--bg)}
+.meta{color:var(--accent2);font-weight:700;font-size:.92rem}
+ul{padding-left:20px;margin:8px 0}li{margin:6px 0;color:var(--muted)}li strong{color:var(--text)}
+.badge{display:inline-block;background:color-mix(in srgb,var(--accent2) 18%,transparent);color:var(--accent2);border-radius:999px;padding:3px 9px;font-size:.8rem;font-weight:750}
+footer{padding:36px 0 50px;border-top:1px solid var(--border);color:var(--muted)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s,transform .55s}.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){.hero{padding-top:50px}.links{gap:11px;font-size:.9rem}}
+@media print{header,.cta,.toggle{display:none}body{background:#fff;color:#111}.card,.stat,.step{box-shadow:none}}
+
+.keywords{font-size:clamp(1.55rem,4vw,2.5rem);line-height:1.25;font-weight:780;letter-spacing:-.02em;margin:22px 0 14px}
+.keywords span{color:var(--accent)}
+.iconrow{display:flex;gap:12px;align-items:center;margin-top:22px}
+.iconlink{width:44px;height:44px;border:1px solid var(--border);border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--card);color:var(--text);text-decoration:none}
+.iconlink:hover{border-color:var(--accent);color:var(--accent)}
+.iconlink svg{width:21px;height:21px;fill:currentColor}
+.iconlink img{width:21px;height:21px;filter:invert(1)}
+html[data-theme="light"] .iconlink img{filter:none}
+.logostrip{padding:8px 0 4px}
+.logolabel{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:18px 0 10px}
+.logos{display:flex;flex-wrap:wrap;gap:10px}
+.logo{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--card);border-radius:999px;padding:7px 13px;font-size:.9rem;font-weight:650}
+.logo img{width:18px;height:18px}
+.brand{font-weight:800;letter-spacing:.01em}
+.project{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:16px 0}
+.project h4{margin:0 0 4px;font-size:1.02rem}
+
+.hero-name{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:18px 0 8px;font-weight:820}
+.hero-role{font-size:clamp(1.25rem,3vw,1.8rem);color:var(--accent);font-weight:720;margin:0 0 16px}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:44px;width:max-content;align-items:center;padding:10px 22px;animation:marquee 28s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track img{height:42px;width:auto;max-width:110px;object-fit:contain}
+.marquee .brand{font-size:1.15rem;white-space:nowrap;color:var(--muted)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+.secnum{color:var(--accent);font-size:.85rem;font-weight:800;letter-spacing:.12em;margin-right:10px}
+
+@media(max-width:720px){
+ .wrap{padding:0 18px}
+ nav{flex-wrap:wrap;gap:10px;padding:14px 0}
+ nav .links{order:3;width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+ .hero{padding:40px 0 28px}
+ .hero-name{font-size:2.35rem}
+ .lead{font-size:1rem}
+ .iconlink{width:48px;height:48px}
+ .marquee-track{gap:30px;animation-duration:20s}
+ .marquee-track img{height:34px}
+ .grid{grid-template-columns:1fr}
+ section{padding:36px 0}
+ h2{font-size:1.45rem}
+ .job,.card{padding:18px}
+ .project{padding-left:12px}
+ footer{flex-direction:column;gap:8px}
+}
+@media(max-width:420px){.hero-name{font-size:2rem}.hero-role{font-size:1.1rem}.pill{font-size:.78rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top">Syed Salman <span>Hasan</span></a>
+<div class="links"><a href="#focus">Focus</a><a href="#approach">Approach</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<button class="toggle" id="theme" type="button" aria-label="Toggle light and dark theme">Light / Dark</button></div>
+</nav></div></header>
+
+<main id="top" class="wrap">
+<div class="hero">
+<span class="pill">Bengaluru, India · Senior Backend &amp; Forward Deployed Engineering</span>
+<h1 class="hero-name">Syed Salman Hasan</h1>
+<p class="hero-role">Senior Backend &amp; Forward Deployed Engineer</p>
+<p class="lead">I build enterprise backend systems and deploy AI automation into production — across banking, government and intellectual-property platforms.</p>
+<div class="iconrow">
+<a class="iconlink" href="mailto:hsalmancs5@gmail.com" aria-label="Email Syed" title="Email"><svg viewBox="0 0 24 24"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm2.3.3L12 11l7.7-5.7H4.3zM20 7.2l-8 5.9-8-5.9V19h16V7.2z"/></svg></a>
+<a class="iconlink" href="https://www.linkedin.com/in/hsalmancs" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
+<a class="iconlink" href="https://github.com/samdruster10" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><img src="https://cdn.simpleicons.org/github" alt=""></a>
+<a class="iconlink" href="#work" aria-label="Selected work" title="Selected work"><svg viewBox="0 0 24 24"><path d="M12 16.5 4.5 9l1.4-1.4L12 13.7l6.1-6.1L19.5 9z"/></svg></a>
+</div>
+</div>
+
+<div class="logostrip">
+<div class="logolabel">Technologies</div>
+<div class="marquee"><div class="marquee-track"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" alt="AWS" style="background:#fff;border-radius:8px;padding:5px" title="AWS" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD" title="GitLab CI/CD" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" title="Maven" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" title="SonarQube" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" alt="AWS" style="background:#fff;border-radius:8px;padding:5px" title="AWS" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD" title="GitLab CI/CD" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven" title="Maven" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" title="SonarQube" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" loading="lazy"></div></div>
+<div class="logolabel">Organisations &amp; platforms worked with</div>
+<div class="logos" style="gap:14px 34px;padding:10px 4px"><span class="brand">Wipro</span><span class="brand">BNY</span><span class="brand">Standard Chartered</span><span class="brand">Trigyn</span><span class="brand">WIPO</span><span class="brand">LokOS</span><span class="brand">HawksCode</span></div>
+</div>
+
+<section id="focus" class="reveal">
+<h2><span class="secnum">01.</span>What I do</h2><p class="sub">Three strengths that compound: deep backend engineering, customer-close deployment, and production reliability.</p>
+<div class="grid">
+<div class="card"><h3>Enterprise backend</h3><p class="muted small">Java 8/11, Spring Boot, REST APIs and microservices for banking and government platforms — designed for auditability, security and scale.</p><div class="tags"><span class="tag">Spring Boot</span><span class="tag">Microservices</span><span class="tag">PostgreSQL</span><span class="tag">Oracle</span></div></div>
+<div class="card"><h3>AI automation &amp; FDE work</h3><p class="muted small">Custom AI agents and MCP servers automating operational workflows, readiness checklists and QA evidence — starting from the customer's actual process, not a demo.</p><div class="tags"><span class="tag">AI agents</span><span class="tag">MCP</span><span class="tag">Workflow automation</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Data, DevOps &amp; reliability</h3><p class="muted small">ETL pipelines, Liquibase migrations with rollback, GitLab CI/CD shared templates and zero-downtime platform upgrades.</p><div class="tags"><span class="tag">GitLab CI/CD</span><span class="tag">Docker</span><span class="tag">Liquibase</span><span class="tag">AWS</span></div></div>
+</div>
+</section>
+
+<section id="approach" class="reveal">
+<h2><span class="secnum">02.</span>How I work with customers</h2><p class="sub">The forward-deployed loop I use on every engagement:</p>
+<div class="steps">
+<div class="step"><h3>Discover</h3><p class="muted small">Understand users, process, pain and the metric that matters.</p></div>
+<div class="step"><h3>Decompose</h3><p class="muted small">Break the problem into data, integrations, risks and a thin MVP.</p></div>
+<div class="step"><h3>Build</h3><p class="muted small">Ship a working slice on real, messy data — early.</p></div>
+<div class="step"><h3>Prove</h3><p class="muted small">Measure impact, failure modes and guardrails before scaling.</p></div>
+<div class="step"><h3>Productionise</h3><p class="muted small">Harden, document runbooks, hand over, feed learnings back.</p></div>
+</div>
+</section>
+
+<section id="work" class="reveal">
+<h2><span class="secnum">03.</span>Selected impact</h2><p class="sub">Outcomes, not just responsibilities.</p>
+<div class="grid">
+<div class="card"><span class="badge">Banking · BNY</span><h3>AI agents for bank operations</h3><p class="muted small">Automated RFC processing with custom AI agents and MCP servers; ~44 JUnit/Mockito test files raised coverage to 100% across SonarQube/AppScan.</p></div>
+<div class="card"><span class="badge">Banking · Standard Chartered</span><h3>ETL &amp; REST orchestration</h3><p class="muted small">10+ ETL pipelines lifted throughput 30–40%; workflow/monitoring APIs cut manual operations by ~50% at ~99% data integrity.</p></div>
+<div class="card"><span class="badge">Government · LokOS</span><h3>Digital platform at field scale</h3><p class="muted small">Resolved 20+ tickets daily across LokOS, Lakhpati Didi and Digital Ajeevika Register; owned UAT/regression for CI/CD rollouts.</p></div>
+<div class="card"><span class="badge">IPR · WIPO</span><h3>Reporting automation</h3><p class="muted small">Java/Spring Boot automation slashed manual reporting effort by 75%, with 100% integrity across 1M+ patent records.</p></div>
+<div class="card"><span class="badge">IoT · HawksCode</span><h3>Smart fleet management</h3><p class="muted small">Java/PostgreSQL/MQTT middleware for real-time device-to-application communication in a fleet product.</p></div>
+<div class="card"><span class="badge">Currently building</span><h3>Bank Ops Copilot &amp; data onboarding</h3><p class="muted small">Portfolio builds in progress: cited RAG with access controls and measured evals, plus a data-onboarding accelerator for messy customer data. Synthetic data only.</p></div>
+</div>
+</section>
+
+<section id="experience" class="reveal">
+<h2><span class="secnum">04.</span>Experience</h2><p class="sub">Banking → government → IPR → IoT: regulated domains where correctness matters.</p>
+<div class="timeline">
+<div class="job"><div class="meta">November 2025 – Present · Bengaluru</div><h3>Wipro Technologies</h3>
+<div class="project"><h4>Senior Application Engineer — Bank of New York (BNY) · June 2026 – Present</h4>
+<ul><li>Java 11 applications, batch and reporting across <strong>7 repositories</strong>; production SQL fixes and data-lineage mapping.</li>
+<li>Custom <strong>AI agents / MCP servers</strong>, Liquibase pipelines with verified rollback, DevOps FastPath onboarding for 7 services.</li>
+<li>Zero-downtime migrations, SSO/access integrations (SiteMinder, Kerberos, SailPoint), breach-control defect resolution with runbooks.</li></ul></div>
+<div class="project"><h4>Senior Software Engineer — Standard Chartered Bank · November 2025 – June 2026</h4>
+<ul><li><strong>10+ ETL pipelines</strong>, +30–40% throughput; REST workflow services, ~50% less manual operations.</li>
+<li>PostgreSQL / Spring Data JPA optimisation, reusable error-handling and parallel processing.</li></ul></div>
+</div>
+<div class="job"><div class="meta">October 2021 – July 2025 · Bengaluru</div><h3>Trigyn Technologies</h3>
+<div class="project"><h4>Software Engineer II — LokOS Digital Platform · October 2023 – July 2025</h4>
+<ul><li>Full-stack resolution across Java 8/Spring, Android (Java) and Angular; performance, UI/UX and data-sync fixes.</li>
+<li>UAT/regression leadership and PostgreSQL validation for CI/CD feature rollouts.</li></ul></div>
+<div class="project"><h4>Associate Software Engineer — WIPO CASE · October 2021 – August 2023</h4>
+<ul><li>Reporting automation (−75% manual effort), +35% data-processing optimisation, REST API support for global teams.</li></ul></div>
+</div>
+<div class="job"><div class="meta">March 2021 – September 2021 · Jaipur</div><h3>HawksCode Technologies</h3>
+<div class="project"><h4>IoT Developer — Smart Fleet Management System</h4>
+<ul><li>Backend middleware and integrations with Java, PostgreSQL, MQTT and embedded systems.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="reveal">
+<h2><span class="secnum">05.</span>Skills</h2><p class="sub">Core stack first; everything here is from production work.</p>
+<div class="grid">
+<div class="card"><h3>Backend</h3><div class="tags"><span class="tag">Java 11 / 8</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Data</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Oracle</span><span class="tag">SQL Server</span><span class="tag">SQL / PL-SQL</span><span class="tag">Liquibase</span><span class="tag">ETL</span></div></div>
+<div class="card"><h3>DevOps &amp; quality</h3><div class="tags"><span class="tag">GitLab CI/CD</span><span class="tag">Docker</span><span class="tag">Maven</span><span class="tag">SonarQube</span><span class="tag">AppScan</span><span class="tag">JUnit / Mockito</span><span class="tag">JaCoCo</span></div></div>
+<div class="card"><h3>Platform &amp; AI</h3><div class="tags"><span class="tag">AWS</span><span class="tag">AI agents</span><span class="tag">MCP servers</span><span class="tag">Splunk</span><span class="tag">Postman</span><span class="tag">JIRA</span><span class="tag">IoT / MQTT</span></div></div>
+</div>
+</section>
+
+<section id="education" class="reveal">
+<h2><span class="secnum">06.</span>Education &amp; certification</h2>
+<div class="grid">
+<div class="card"><h3>AWS Certified Cloud Practitioner</h3><p class="muted small">Amazon Web Services</p></div>
+<div class="card"><h3>PG-Diploma in IoT</h3><p class="muted small">ACTS-CDAC, Bengaluru · 2019–2020</p></div>
+<div class="card"><h3>B.Tech, Computer Science</h3><p class="muted small">Integral University, Lucknow · 2015–2019</p></div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Let's build something that ships.</h2>
+<p class="sub">Based in Bengaluru, open to senior backend and forward-deployed roles — including remote and relocation. Email is fastest.</p>
+<div class="cta">
+<a class="btn primary" href="mailto:hsalmancs5@gmail.com">hsalmancs5@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/hsalmancs" target="_blank" rel="noopener">linkedin.com/in/hsalmancs</a>
+<a class="btn" href="https://github.com/samdruster10" target="_blank" rel="noopener">github.com/samdruster10</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Syed Salman Hasan · Bengaluru, India · Built with plain HTML/CSS/JS · Hosted on GitHub Pages</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const t=document.getElementById('theme');
+if(localStorage.getItem('theme')==='light')document.body.classList.add('light');
+t.addEventListener('click',()=>{document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark');});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
