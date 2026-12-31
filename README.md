@@ -4,7 +4,7 @@ Portfolio website
 
 One-page portfolio tailored for Senior Backend and Forward Deployed Engineer roles, built from my résumé.
 
-**Live site:** https://samdruster10.github.io/Website/
+**Live site:** https://samdruster10.github.io/
 
 ## Highlights
 - Impact stats and selected outcomes (BNY, Standard Chartered, LokOS, WIPO, IoT fleet)
