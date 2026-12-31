@@ -33,6 +33,6 @@ Discover → Decompose → Build a working slice → Prove with metrics/evals �
 
 ## Availability
 
-Open to **Senior Backend / Forward Deployed Engineer / Applied AI** roles — Bengaluru, remote or relocation; 30-day notice. Select engineering engagements considered where scope, timing and contractual permissions allow.
+Open to **Senior Backend / Forward Deployed Engineer / Applied AI** roles — Bengaluru, remote or relocation; 30-day notice.
 
 📧 hsalmancs5@gmail.com
