@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise Development — Syed Salman Hasan</title>
+<meta name="description" content="Enterprise development highlights, summaries and achievements by Syed Salman Hasan across banking, government, IPR and IoT.">
+<style>
+:root{--bg:#0b1220;--bg2:#0e1830;--card:#111a2e;--text:#e8eef8;--muted:#a9b7cc;--accent:#4da3ff;--accent2:#2dd4bf;--border:#22314f;--shadow:0 18px 45px rgba(0,0,0,.35)}
+body.light{--bg:#f6f8fc;--bg2:#eaf1fb;--card:#ffffff;--text:#12203a;--muted:#4d5f7a;--border:#d7e1f0;--shadow:0 14px 35px rgba(18,32,58,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:20}
+nav{display:flex;justify-content:space-between;align-items:center;padding:13px 0;gap:14px;flex-wrap:wrap}
+.brand{font-weight:850;color:var(--text);letter-spacing:-.02em}.brand span{color:var(--accent)}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem;align-items:center}
+.toggle{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.88rem}
+.hero{padding:64px 0 40px;max-width:900px}
+.pill{display:inline-block;border:1px solid var(--border);background:var(--card);border-radius:999px;padding:6px 12px;color:var(--accent2);font-weight:700;font-size:.84rem}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:760;line-height:1.04;letter-spacing:-.035em;margin:.35em 0}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.75rem;letter-spacing:-.02em;margin:0 0 8px}h3{margin:.15em 0 .35em}
+.sub{color:var(--muted);margin:0 0 22px;max-width:760px}
+.lead{font-size:1.16rem;color:var(--muted);max-width:800px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:11px;border:1px solid var(--border);background:var(--card);color:var(--text);font-weight:700}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#06101f}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:38px 0 6px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.65rem;letter-spacing:-.03em}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:46px 0;border-top:1px solid var(--border)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:21px;transition:transform .18s,border-color .18s}
+.card:hover{border-color:var(--accent)}
+.icon{font-size:1.45rem}.muted{color:var(--muted)}.small{font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.84rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#06101f;font-weight:850;margin-bottom:10px}
+.timeline{border-left:2px solid var(--border);margin-left:8px;padding-left:26px}
+.job{position:relative;padding:8px 0 26px}.job:last-child{padding-bottom:4px}
+.job::before{content:"";position:absolute;left:-35px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--accent2);border:3px solid var(--bg)}
+.meta{color:var(--accent2);font-weight:700;font-size:.92rem}
+ul{padding-left:20px;margin:8px 0}li{margin:6px 0;color:var(--muted)}li strong{color:var(--text)}
+.badge{display:inline-block;background:color-mix(in srgb,var(--accent2) 18%,transparent);color:var(--accent2);border-radius:999px;padding:3px 9px;font-size:.8rem;font-weight:750}
+footer{padding:36px 0 50px;border-top:1px solid var(--border);color:var(--muted)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s,transform .55s}.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){.hero{padding-top:50px}.links{gap:11px;font-size:.9rem}}
+@media print{header,.cta,.toggle{display:none}body{background:#fff;color:#111}.card,.stat,.step{box-shadow:none}}
+
+.keywords{font-size:clamp(1.55rem,4vw,2.5rem);line-height:1.25;font-weight:780;letter-spacing:-.02em;margin:22px 0 14px}
+.keywords span{color:var(--accent)}
+.iconrow{display:flex;gap:12px;align-items:center;margin-top:22px}
+.iconlink{width:44px;height:44px;border:1px solid var(--border);border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--card);color:var(--text);text-decoration:none}
+.iconlink:hover{border-color:var(--accent);color:var(--accent)}
+.iconlink svg{width:21px;height:21px;fill:currentColor}
+.iconlink img{width:21px;height:21px;filter:invert(1)}
+html[data-theme="light"] .iconlink img{filter:none}
+.logostrip{padding:8px 0 4px}
+.logolabel{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:18px 0 10px}
+.logos{display:flex;flex-wrap:wrap;gap:10px}
+.logo{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--card);border-radius:999px;padding:7px 13px;font-size:.9rem;font-weight:650}
+.logo img{width:18px;height:18px}
+.brand{font-weight:800;letter-spacing:.01em}
+.project{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:16px 0}
+.project h4{margin:0 0 4px;font-size:1.02rem}
+
+.hero-name{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:18px 0 8px;font-weight:820}
+.hero-role{font-size:clamp(1.25rem,3vw,1.8rem);color:var(--accent);font-weight:720;margin:0 0 16px}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:44px;width:max-content;align-items:center;padding:10px 22px;animation:marquee 28s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track img{height:42px;width:auto;max-width:110px;object-fit:contain}
+.marquee .brand{font-size:1.15rem;white-space:nowrap;color:var(--muted)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+.secnum{color:var(--accent);font-size:.85rem;font-weight:800;letter-spacing:.12em;margin-right:10px}
+
+@media(max-width:720px){
+ .wrap{padding:0 18px}
+ nav{flex-wrap:wrap;gap:10px;padding:14px 0}
+ nav .links{order:3;width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+ .hero{padding:40px 0 28px}
+ .hero-name{font-size:2.35rem}
+ .lead{font-size:1rem}
+ .iconlink{width:48px;height:48px}
+ .marquee-track{gap:30px;animation-duration:20s}
+ .marquee-track img{height:34px}
+ .grid{grid-template-columns:1fr}
+ section{padding:36px 0}
+ h2{font-size:1.45rem}
+ .job,.card{padding:18px}
+ .project{padding-left:12px}
+ footer{flex-direction:column;gap:8px}
+}
+@media(max-width:420px){.hero-name{font-size:2rem}.hero-role{font-size:1.1rem}.pill{font-size:.78rem}}
+</style></head><body><div class="wrap">
+<nav><a class="logo" href="index.html">Syed Salman <span>Hasan</span></a><div class="links"><a href="index.html#focus">What I do</a><a href="index.html#work">Impact</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div></nav>
+<div class="hero"><span class="pill">Enterprise development</span>
+<h1 class="hero-name">Work highlights &amp; achievements</h1>
+<p class="lead">Five years of production systems in regulated domains — what was built, why it mattered, and the measured outcome.</p></div>
+
+<section><h2><span class="secnum">01.</span>Banking — Bank of New York (BNY) · Wipro</h2>
+<p class="sub">Senior Application Engineer · June 2026 – Present</p>
+<div class="grid">
+<div class="card"><h3>AI agents &amp; MCP automation</h3><p class="muted small">Built custom AI agents and MCP servers automating RFC processing and operational workflows inside a regulated bank environment.</p></div>
+<div class="card"><h3>7 repositories maintained</h3><p class="muted small">Java 11 applications, batch and reporting across 7 repos; production SQL fixes, data-lineage mapping and breach-control defect resolution with runbooks.</p></div>
+<div class="card"><h3>Quality &amp; security gates</h3><p class="muted small">~44 JUnit/Mockito test files raised coverage to 100% across SonarQube/AppScan quality scans.</p></div>
+<div class="card"><h3>Zero-downtime delivery</h3><p class="muted small">Liquibase pipelines with verified rollback, DevOps FastPath onboarding for 7 services, SSO integrations (SiteMinder, Kerberos, SailPoint).</p></div>
+</div></section>
+
+<section><h2><span class="secnum">02.</span>Banking — Standard Chartered · Wipro</h2>
+<p class="sub">Senior Software Engineer · November 2025 – June 2026</p>
+<div class="grid">
+<div class="card"><h3>10+ ETL pipelines</h3><p class="muted small">Designed and optimised ETL pipelines lifting throughput 30–40% at ~99% data integrity.</p></div>
+<div class="card"><h3>REST workflow orchestration</h3><p class="muted small">Workflow and monitoring APIs cut manual operations by ~50%.</p></div>
+<div class="card"><h3>Data-layer optimisation</h3><p class="muted small">PostgreSQL / Spring Data JPA tuning, reusable error-handling and parallel processing patterns reused across services.</p></div>
+</div></section>
+
+<section><h2><span class="secnum">03.</span>Government — LokOS Digital Platform · Trigyn</h2>
+<p class="sub">Software Engineer II · October 2023 – July 2025</p>
+<div class="grid">
+<div class="card"><h3>Field-scale platform support</h3><p class="muted small">Resolved 20+ tickets daily across LokOS, Lakhpati Didi and Digital Ajeevika Register — full-stack fixes across Java 8/Spring, Android (Java) and Angular.</p></div>
+<div class="card"><h3>Release quality ownership</h3><p class="muted small">Led UAT/regression and PostgreSQL validation for CI/CD feature rollouts to field users.</p></div>
+<div class="card"><h3>Performance &amp; data-sync fixes</h3><p class="muted small">UI/UX, performance and offline data-sync issue resolution for low-connectivity field operations.</p></div>
+</div></section>
+
+<section><h2><span class="secnum">04.</span>Intellectual Property — WIPO CASE · Trigyn</h2>
+<p class="sub">Associate Software Engineer · October 2021 – August 2023</p>
+<div class="grid">
+<div class="card"><h3>Reporting automation −75%</h3><p class="muted small">Java/Spring Boot automation slashed manual reporting effort by 75%.</p></div>
+<div class="card"><h3>1M+ patent records, 100% integrity</h3><p class="muted small">Data-processing optimisation (+35%) with 100% integrity across 1M+ patent records.</p></div>
+<div class="card"><h3>Global REST API support</h3><p class="muted small">REST API support for global IP-office teams on the WIPO CASE platform.</p></div>
+</div></section>
+
+<section><h2><span class="secnum">05.</span>IoT Product — Smart Fleet Management · HawksCode</h2>
+<p class="sub">IoT Developer · March – September 2021</p>
+<div class="grid">
+<div class="card"><h3>Real-time device middleware</h3><p class="muted small">Java/PostgreSQL/MQTT backend middleware and integrations for real-time device-to-application communication in a fleet product.</p></div>
+</div></section>
+
+<section><h2><span class="secnum">06.</span>Currently building</h2>
+<p class="sub">Portfolio builds in progress — synthetic data only, not customer deployments.</p>
+<div class="grid">
+<div class="card"><h3>Bank Ops Copilot</h3><p class="muted small">Cited RAG with access controls and measured evals for bank operations knowledge.</p></div>
+<div class="card"><h3>Data-onboarding accelerator</h3><p class="muted small">Audit and mapping tooling for messy customer data onboarding.</p></div>
+</div>
+<p style="margin-top:26px"><a class="btn primary" href="index.html">← Back to portfolio</a></p>
+</section>
+<footer><span>Syed Salman Hasan · Bengaluru, India</span><span><a href="mailto:hsalmancs5@gmail.com">hsalmancs5@gmail.com</a></span></footer>
+</div></body></html>
