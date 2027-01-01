@@ -7,7 +7,7 @@ I build production backend systems and deploy AI automation into regulated, cust
 
 **Portfolio:** https://samdruster10.github.io/  
 **Working demo:** https://samdruster10.github.io/demo.html  
-**Flagship case study:** https://samdruster10.github.io/case-study-bny-ai-agents.html  
+**Flagship case study:** https://samdruster10.github.io/case-study-ai-agents.html  
 **LinkedIn:** https://www.linkedin.com/in/hsalmancs
 
 ## Featured work

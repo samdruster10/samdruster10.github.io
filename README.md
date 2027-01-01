@@ -7,7 +7,7 @@ Java · Spring Boot · Microservices · AI Agents/MCP · AWS · CI/CD
 - Portfolio: https://samdruster10.github.io/
 - Jobs & résumé: https://samdruster10.github.io/jobs.html
 - Demo: https://samdruster10.github.io/demo.html
-- Case study: https://samdruster10.github.io/case-study-bny-ai-agents.html
+- Case study: https://samdruster10.github.io/case-study-ai-agents.html
 - LinkedIn: https://www.linkedin.com/in/hsalmancs
 - Email: hsalmancs5@gmail.com
 
